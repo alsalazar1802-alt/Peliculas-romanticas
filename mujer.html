@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mujer Bonita</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: pink;
+      color: var(--text);
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: row;
+      gap: 24px;
+      align-items: flex-start;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      padding: 20px;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .poster {
+      flex: 0 0 320px;
+      max-width: 40%;
+    }
+
+    .poster img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      object-fit: cover;
+    }
+
+    .details {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #a12d2d;
+      margin: 0;
+    }
+
+    .meta {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      color: #6b3a3a;
+      font-weight: 600;
+    }
+
+    .synopsis {
+      font-size: 15px;
+      line-height: 1.5;
+      color: black;
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .thumbs img {
+      width: 100px;
+      height: 70px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .actions {
+      margin-top: auto;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .btn-trailer {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn-watch {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn-inicio {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 20px;
+      }
+      .movie-card {
+        flex-direction: column;
+        align-items: center;
+      }
+      .poster {
+        max-width: 100%;
+      }
+      .title {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <article class="movie-card">
+    <div class="poster">
+      <img src="img/mb.jpg" alt="Mujer Bonita — póster principal">
+    </div>
+
+    <div class="details">
+      <h2 class="title">Mujer Bonita</h2>
+
+      <div class="meta">
+        <span>1990</span>
+        <span>1h 59min</span>
+        <span>Romance / Comedia</span>
+      </div>
+
+      <p class="synopsis">
+        Trata sobre la relación entre Edward Lewis, un rico empresario, y Vivian Ward, una prostituta, a quienes se les ocurre la idea de que ella lo acompañe durante una semana a cambio de dinero para eventos sociales. A medida que transcurre la semana, desarrollan una conexión genuina y comienzan a enamorarse, lo que los lleva a cuestionar sus vidas y roles sociales. La película es una versión moderna del cuento de hadas de Cenicienta, donde el amor transforma a ambos personajes y Edward se inspira a cambiar su forma de hacer negocios.
+      </p>
+
+      <div class="thumbs">
+        <img src="img/foto.m.jpg" alt="Escena 1">
+        <img src="img/foto2.m.jpg" alt="Escena 2">
+        <img src="img/foto3.m.jpg" alt="Escena 3">
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-trailer" href="https://www.youtube.com/watch?v=IYu_JbWa1Yg" target="_blank">Ver tráiler</a>
+        <a class="btn btn-watch" href="https://www.disneyplus.com/es-ar/browse/entity-d4cddf96-fc7c-4a1a-ab19-f70f51e66252?distributionPartner=google" target="_blank">Ver película</a>
+        <a class="btn btn-inicio" href="clasicas.html">Volver al Inicio</a>
+      </div>
+    </div>
+  </article>
+
+</body>
+</html>

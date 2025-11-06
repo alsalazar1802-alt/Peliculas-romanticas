@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiero robarme a la novia</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: pink;
+      color: var(--text);
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: row;
+      gap: 24px;
+      align-items: flex-start;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      padding: 20px;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .poster {
+      flex: 0 0 320px;
+      max-width: 40%;
+    }
+
+    .poster img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      object-fit: cover;
+    }
+
+    .details {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #a12d2d;
+      margin: 0;
+    }
+
+    .meta {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      color: #6b3a3a;
+      font-weight: 600;
+    }
+
+    .synopsis {
+      font-size: 15px;
+      line-height: 1.5;
+      color: black;
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .thumbs img {
+      width: 100px;
+      height: 70px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .actions {
+      margin-top: auto;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .btn-trailer {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn-watch {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn-inicio {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 20px;
+      }
+      .movie-card {
+        flex-direction: column;
+        align-items: center;
+      }
+      .poster {
+        max-width: 100%;
+      }
+      .title {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <article class="movie-card">
+    <div class="poster">
+      <img src="img/qraln.jpg" alt="Quiero robarme a la novia">
+    </div>
+
+    <div class="details">
+      <h2 class="title">Quiero robarme a la novia</h2>
+
+      <div class="meta">
+        <span>2008</span>
+        <span>1h 41min</span>
+        <span>Comedia / Romance</span>
+      </div>
+
+      <p class="synopsis">
+        Sigue a Tom, un soltero empedernido que se da cuenta de que está enamorado de su mejor amiga, Hannah, justo cuando ella se compromete con un apuesto escocés y se muda a su país. Cuando Hannah le pide a Tom que sea su "dama" de honor, él acepta a regañadientes el papel, decidido a sabotear la boda desde dentro y convencerla de que él es el hombre adecuado para ella antes de perderla para siempre.
+      </p>
+
+      <div class="thumbs">
+        <img src="img/foto.nv.jpg" alt="Escena 1">
+        <img src="img/foto2.nv.jpg" alt="Escena 2">
+        <img src="img/foto3.nv.jpg" alt="Escena 3">
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-trailer" href="https://www.youtube.com/watch?v=XFQN3biQ4x8" target="_blank">Ver tráiler</a>
+        <a class="btn btn-watch" href="https://tv.apple.com/ar/movie/quiero-robarme-a-la-novia/umc.cmc.5a54x790nbz468r3l8j63icz?action=play" target="_blank">Ver película</a>
+        <a class="btn btn-inicio" href="comedias.html">Volver al Inicio</a>
+      </div>
+    </div>
+  </article>
+
+</body>
+</html>
